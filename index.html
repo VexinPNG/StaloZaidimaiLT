@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="lt">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Angliškų stalo žaidimų kortelių ir gebėjimų vertimai į lietuvių kalbą.">
+  <meta name="theme-color" content="#18251f">
+  <title>StaloZaidimaiLT — stalo žaidimų vertimai</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="./" aria-label="StaloZaidimaiLT pradžia">StaloZaidimai<span>LT</span></a>
+    <div class="header-tools">
+      <span class="tagline" data-i18n="tagline">Stalo žaidimai, kuriuos lengviau žaisti kartu.</span>
+      <div class="language-switch" role="group" aria-label="Svetainės kalba">
+        <button type="button" class="language-button active" data-lang="lt" aria-pressed="true">LT</button>
+        <button type="button" class="language-button" data-lang="en" aria-pressed="false">EN</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="intro">
+      <p class="eyebrow" data-i18n="eyebrow">STALO ŽAIDIMŲ PAGALBININKAS</p>
+      <h1 data-i18n-html="heroTitle">Rask, ko ieškai.<br><em>Grįžk prie žaidimo.</em></h1>
+      <p class="intro-copy" data-i18n="introCopy">Ieškok veikėjų pagal angliškus pavadinimus ir skaityk jų gebėjimų vertimus lietuviškai. Žaidimų sąrašas nuolat plėsis.</p>
+    </section>
+
+    <section class="library" aria-labelledby="library-title">
+      <div class="section-heading">
+        <div><p class="eyebrow" data-i18n="libraryEyebrow">ŽAIDIMŲ BIBLIOTEKA</p><h2 id="library-title" data-i18n="chooseGame">Pasirink žaidimą</h2></div>
+        <span class="game-count" id="game-count"></span>
+      </div>
+      <div id="game-list" class="game-list" aria-live="polite"></div>
+    </section>
+
+    <section id="game-view" class="game-view" hidden aria-labelledby="game-title">
+      <button id="back-button" class="back-button" type="button" data-i18n="back">← Visi žaidimai</button>
+      <div class="game-heading">
+        <div><p class="eyebrow" data-i18n="gameEyebrow">VERTIMŲ PAGALBININKAS</p><h2 id="game-title"></h2><p id="game-description" class="game-description"></p></div>
+      </div>
+      <label class="search-label" for="search-input" data-i18n="searchLabel">Ieškok pagal anglišką pavadinimą arba lietuvišką tekstą</label>
+      <input id="search-input" class="search-input" type="search" placeholder="Pvz., Leaptoad" autocomplete="off">
+      <div id="filters" class="filters" aria-label="Filtruoti pagal leidimą"></div>
+      <div class="results-top"><span id="result-count"></span><span class="hint" data-i18n="searchHint">Patarimas: paieška veikia abiem kalbomis</span></div>
+      <div id="results" class="results" aria-live="polite"></div>
+      <p class="draft-note" data-i18n="draftNote">Vertimai skirti patogesniam žaidimui ir dar gali būti tikslinami. Jei kyla neaiškumų, vadovaukitės originaliomis žaidimo taisyklėmis.</p>
+    </section>
+  </main>
+
+  <footer><strong>StaloZaidimaiLT</strong><span data-i18n="footer">Nuolat augantis pagalbininkas stalo žaidimų vakarams.</span></footer>
+  <script src="data/games.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
