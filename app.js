@@ -22,6 +22,9 @@
       gameEyebrow:'VERTIMŲ PAGALBININKAS', searchLabel:'Ieškok pagal anglišką pavadinimą arba lietuvišką tekstą',
       placeholder:'Pvz., Leaptoad', searchHint:'Patarimas: paieška veikia abiem kalbomis',
       draftNote:'Vertimai skirti patogesniam žaidimui ir dar gali būti tikslinami. Jei kyla neaiškumų, vadovaukitės originaliomis žaidimo taisyklėmis.',
+      copyrightTitle:'Neoficialus gerbėjų projektas',
+      copyrightText:'StaloZaidimaiLT yra nepriklausomas gerbėjų projektas, nesusijęs su CMYK ir jų nepatvirtintas. Originalaus žaidimo turinys ir prekių ženklai priklauso atitinkamiems teisių turėtojams.',
+      copyrightCredit:'Originalus žaidimas: Magical Athlete. Leidėjas: CMYK.',
       footer:'Nuolat augantis pagalbininkas stalo žaidimų vakarams.', allEntries:'Visi veikėjai',
       oneGame:'žaidimas', manyGames:'žaidimai', oneEntry:'rezultatas', manyEntries:'rezultatų',
       translated:'išversti veikėjai', noMatches:'Nieko nerasta. Pabandyk kitą rašybą arba paieškos žodį.'
@@ -34,6 +37,9 @@
       gameEyebrow:'TRANSLATION COMPANION', searchLabel:'Search by English name or Lithuanian text',
       placeholder:'e.g. Leaptoad', searchHint:'Tip: search works in both languages',
       draftNote:'Translations are provided to make playing easier and may be refined. If anything is unclear, follow the original game rules.',
+      copyrightTitle:'Unofficial fan-made resource',
+      copyrightText:'StaloZaidimaiLT is an independent fan-made resource and is not affiliated with or endorsed by CMYK. Original game content and trademarks belong to their respective rights holders.',
+      copyrightCredit:'Original game: Magical Athlete. Publisher: CMYK.',
       footer:'A growing companion for board-game nights.', allEntries:'All racers',
       oneGame:'game', manyGames:'games', oneEntry:'result', manyEntries:'results',
       translated:'translated entries', noMatches:'No matches found. Try another spelling or search term.'
